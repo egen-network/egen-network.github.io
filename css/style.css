@@ -624,3 +624,10 @@ ul.compact .meta {
 }
 .stack .outputs a { color: inherit; text-decoration-color: rgba(184,114,42,.5); }
 .stack > li { padding-bottom: 1.15rem; }
+
+/* ---- Closed application cycle ---- */
+.closed-note {
+  font-size: .95rem; color: var(--text-muted);
+  border-left: 2px solid var(--rule-strong);
+  padding-left: .9rem; margin-bottom: 1.25rem;
+}
