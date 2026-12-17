@@ -631,3 +631,9 @@ ul.compact .meta {
   border-left: 2px solid var(--rule-strong);
   padding-left: .9rem; margin-bottom: 1.25rem;
 }
+
+/* ---- Cohort intro paragraph ---- */
+.cohort-intro {
+  font-size: .98rem; color: var(--text);
+  max-width: var(--measure); margin: .3rem 0 1.4rem;
+}
